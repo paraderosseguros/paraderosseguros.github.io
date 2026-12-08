@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "survey": "censo",
-  "updated_at": "2026-12-07T04:52:45-05:00",
+  "updated_at": "2026-12-07T19:44:08-05:00",
   "tickets": {
     "d9d3421696c38ebaf983a884204a34ed90b26e1d50f60316aa8578e559142419": "CENSO-0001",
     "319e5980c18628ce8baeedf6ee4db8fdb2effe7eab9fcee38354ada99827bc02": "CENSO-0001",
@@ -347,7 +347,21 @@
     "e254e5eee05234456c9d49491b531f1f7df37038ac025f4476242c6524a33eb0": "CENSO-0003",
     "5f5ce1612fe22593e601c0f2f3b14f85273ea859f2680dcc5eaf0ed68bb2ffa9": "CENSO-0003",
     "4e2f0d5ef4ca3adc75fca3b479bf4f9e00bdd8b13a9a9d7862027e1c6457edd5": "CENSO-0003",
-    "3b8be5183c9d378b466a2af8b55c656749f47d2764a2e79310ff751e5361ba8e": "CENSO-0003"
+    "3b8be5183c9d378b466a2af8b55c656749f47d2764a2e79310ff751e5361ba8e": "CENSO-0003",
+    "b8d828b25364b4b27ab1749b6183c4a87f03fda2e9504868435b8628c50196ef": "CENSO-0003",
+    "61297496315e6e7197870199605de25075968f3599db5868dcb6d55e344ce165": "CENSO-0003",
+    "1c33d70a5c3af571b9e7696fbc42272befb2fa8b5e83f6da6659dccff69e7153": "CENSO-0003",
+    "64f004e9deebdd13d1f1a3bb45b4838d8795e89757ff97b48dbfbea170d5bab6": "CENSO-0003",
+    "abedded58cacdeada8d43a3e7b248ff6bdbd196ac3031901dba63ba18efdeac1": "CENSO-0003",
+    "4601684477470da314bfec3fe2bcd7f5aea0aabff789fcde139e54764fb8c3ff": "CENSO-0003",
+    "63b003a049c00aa718ebb3b62f344ede0406b1b6e3900b5d7b19a5c545753cd3": "CENSO-0003",
+    "35233bad7ddf95f9b881c8c8c42297ed9f4f4a1f755304ed4daf1f6c3fc2ef91": "CENSO-0003",
+    "100f96992853f2eabc0dfefd4f07091d2cba017501d7e532f53c0551e864eca4": "CENSO-0003",
+    "078a1634b3fa49547aaf87d8d59c9d776382d8dead34accc8f811b1dd923f8cd": "CENSO-0003",
+    "1c30fa18f8207ee7ac061dfd42b1ca026321c86e6b41b7c3aadc38bbad1a4b1b": "CENSO-0003",
+    "27c276ae8dc338a13570667a5438a590f99a1afa5d6536af491f0f84f5143d6c": "CENSO-0003",
+    "f49f3a880edbeef81796b0a6a19835be9fac935b7e5608498b88043f857e89b6": "CENSO-0003",
+    "aa8f55ea1eca3940c2551ae418187dc609ff1e1c7bdc8c75dece3f8754bcb27d": "CENSO-0003"
   },
   "groups": {
     "CENSO-0001": {
@@ -359,9 +373,8 @@
       "state": "preparacion"
     },
     "CENSO-0003": {
-      "count": 45,
+      "count": 59,
       "state": "preparacion"
     }
   }
 }
-
