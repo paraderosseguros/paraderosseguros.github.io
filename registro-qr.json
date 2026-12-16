@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "survey": "qr",
-  "updated_at": "2026-12-14T17:36:16-05:00",
+  "updated_at": "2026-12-16T12:48:00-05:00",
   "tickets": {
     "c49d4e67199462c3ea9994710e50a1a9ac82bb1272df97ea5ea0b11e8818a9ec": "QR-0001",
     "627e0fc2f14010f302760557274466055c9396791578360d5703c09a6e607c4f": "QR-0001",
@@ -28,11 +28,12 @@
     "ab55c6e7191220d49eef95535f66bfdc4afff021e9be332a64834635a06ae7c6": "QR-0001",
     "e22a74fd419572344527944979320036c44f299b241c6ce403373aae8edf38e1": "QR-0001",
     "3d6e69b32581d433b9a0fd0c49e9fcffd8ea9d7f20858cc190334e1c31376ea3": "QR-0001",
-    "bc6d3da119a2f89fac4722fa02c707b5f2a8aa217f185fde0c0eaa415dd41269": "QR-0001"
+    "bc6d3da119a2f89fac4722fa02c707b5f2a8aa217f185fde0c0eaa415dd41269": "QR-0001",
+    "78ec7f29e01d3c971bf0330dc426bca3d73c153688293b50fe7a58c1af0532dc": "QR-0001"
   },
   "groups": {
     "QR-0001": {
-      "count": 26,
+      "count": 27,
       "state": "preparacion"
     }
   }
